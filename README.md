@@ -4,7 +4,7 @@ SPE LAN-Unit is an independent Windows application for remote control of SPE Exp
 
 ## Downloads
 
-Approved standalone Windows 64-bit executables and version-specific release notes will be available on the [Releases page](https://github.com/arsk4pro-cmd/SPE-LAN-UNIT-Downloads/releases). No release has been published yet.
+Approved standalone Windows 64-bit executables and version-specific release notes will be available on the [Releases page](https://github.com/arsk4pro-cmd/SPE-LAN-UNIT-Downloads/releases). The first release, [SPE LAN-Unit v2.1.0](https://github.com/arsk4pro-cmd/SPE-LAN-UNIT-Downloads/releases/tag/v2.1.0), is now available.
 
 ## Installation
 
